@@ -1,0 +1,21 @@
+event_id,account_id,campaign_id,lead_id,event_ts,event_type,outcome,response_time_hours,cost,revenue,industry,seniority,geography,campaign_name,target_segment
+E001,A001,C001,L001,2026-08-18T09:10:00,invite,accepted,24,0.20,0,Technology,Manager,India,Tech Recruiters,Recruiters
+E002,A001,C001,L002,2026-08-18T09:15:00,invite,accepted,18,0.20,0,Finance,Director,India,Tech Recruiters,Recruiters
+E003,A001,C001,L003,2026-08-18T09:20:00,invite,ghosted,,0.20,0,Healthcare,Manager,India,Tech Recruiters,Recruiters
+E004,A001,C001,L004,2026-08-18T09:25:00,message,replied,6,0.10,250,Technology,VP,India,Tech Recruiters,Recruiters
+E005,A002,C002,L005,2026-08-18T10:10:00,invite,accepted,12,0.20,0,SaaS,Manager,India,SaaS Leaders,Decision Makers
+E006,A002,C002,L006,2026-08-18T10:15:00,invite,declined,,0.20,0,SaaS,Director,India,SaaS Leaders,Decision Makers
+E007,A002,C002,L007,2026-08-18T10:20:00,message,replied,4,0.10,500,Technology,Director,India,SaaS Leaders,Decision Makers
+E008,A003,C003,L008,2026-08-19T11:00:00,invite,accepted,30,0.20,0,Healthcare,VP,US,Healthcare Growth,Healthcare
+E009,A003,C003,L009,2026-08-19T11:05:00,invite,accepted,28,0.20,0,Healthcare,Manager,US,Healthcare Growth,Healthcare
+E010,A003,C003,L010,2026-08-19T11:10:00,invite,ghosted,,0.20,0,Healthcare,Director,US,Healthcare Growth,Healthcare
+E011,A003,C003,L011,2026-08-19T11:15:00,message,replied,10,0.10,300,Healthcare,Manager,US,Healthcare Growth,Healthcare
+E012,A004,C004,L012,2026-08-20T12:00:00,invite,accepted,20,0.20,0,Technology,Manager,UK,Enterprise Tech,Enterprise
+E013,A004,C004,L013,2026-08-20T12:05:00,invite,declined,,0.20,0,Finance,VP,UK,Enterprise Tech,Enterprise
+E014,A004,C004,L014,2026-08-20T12:10:00,message,replied,8,0.10,400,Technology,Director,UK,Enterprise Tech,Enterprise
+E015,A004,C004,L015,2026-08-20T12:15:00,invite,ghosted,,0.20,0,Finance,Manager,UK,Enterprise Tech,Enterprise
+E016,A001,C001,L016,2026-08-21T09:00:00,invite,accepted,22,0.20,0,SaaS,Manager,India,Tech Recruiters,Recruiters
+E017,A001,C001,L017,2026-08-21T09:05:00,message,replied,5,0.10,350,Technology,Director,India,Tech Recruiters,Recruiters
+E018,A002,C002,L018,2026-08-21T10:00:00,invite,accepted,16,0.20,0,SaaS,Manager,India,SaaS Leaders,Decision Makers
+E019,A003,C003,L019,2026-08-21T11:00:00,invite,ghosted,,0.20,0,Healthcare,Manager,US,Healthcare Growth,Healthcare
+E020,A004,C004,L020,2026-08-21T12:00:00,message,replied,7,0.10,450,Technology,VP,UK,Enterprise Tech,Enterprise
