@@ -13,4 +13,5 @@ venv/
 .vscode/
 .idea/
 .DS_Store
-*.pbi\n*.pbix.user
+*.pbi
+*.pbix.user
