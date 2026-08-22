@@ -1,0 +1,21 @@
+Invites Sent = CALCULATE(COUNTROWS(FactOutreach), FactOutreach[event_type] = "invite")
+
+Accepted Invites = CALCULATE(COUNTROWS(FactOutreach), FactOutreach[outcome] = "accepted")
+
+Acceptance Rate = DIVIDE([Accepted Invites], [Invites Sent], 0)
+
+Replies = CALCULATE(COUNTROWS(FactOutreach), FactOutreach[outcome] = "replied")
+
+Reply Rate = DIVIDE([Replies], [Invites Sent], 0)
+
+Conversions = CALCULATE(COUNTROWS(FactOutreach), FactOutreach[revenue] > 0)
+
+Conversion Rate = DIVIDE([Conversions], [Replies], 0)
+
+Total Revenue = SUM(FactOutreach[revenue])
+
+Total Cost = SUM(FactOutreach[cost])
+
+ROI = DIVIDE([Total Revenue] - [Total Cost], [Total Cost], 0)
+
+Throughput % = DIVIDE([Invites Sent], SUM(DimAccount[daily_invite_limit]), 0)
